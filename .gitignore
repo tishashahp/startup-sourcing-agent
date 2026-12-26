@@ -6,3 +6,5 @@ inbox/*
 !inbox/.keep
 last-run.log
 .DS_Store
+
+pages/

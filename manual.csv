@@ -2,9 +2,27 @@ company,sector,note,source,customer_order,link
 Blurgs Innovations Private Limited,Defence and space,"Ship tracking system, first bought by Bharat Electronics in January 2024",iDEX orders,yes,https://idex.gov.in
 CYRAN AI Solutions Private Limited,AI,"Satellite image analysis, ordered by the Indian Army",iDEX orders,yes,https://idex.gov.in
 Parallax Labs,AI,"AI training modules for Su-30MKI technicians, ordered by HAL",iDEX orders,yes,https://idex.gov.in
-SecneurX Technologies Private Limited,Security,"Email security that keeps data in India, ordered by Bharat Electronics",iDEX orders,yes,https://idex.gov.in
-Seconize Technologies Pvt. Ltd.,Security,"Software that finds weak points in a company's IT, ordered by Bharat Electronics",iDEX orders,yes,https://idex.gov.in
+SecneurX Technologies Private Limited,Cyber security,"Email security that keeps data in India, ordered by Bharat Electronics",iDEX orders,yes,https://idex.gov.in
+Seconize Technologies Pvt. Ltd.,Cyber security,"Software that finds weak points in a company's IT, ordered by Bharat Electronics",iDEX orders,yes,https://idex.gov.in
 Iotina Technologies Private Limited,AI,"Spots unusual flight paths, ordered by Bharat Electronics",iDEX orders,yes,https://idex.gov.in
 Optimized Electrotech Pvt. Ltd.,Defence and space,"AI imaging guidance, ordered by Bharat Dynamics",iDEX orders,yes,https://idex.gov.in
 Swadeshi Empresa Private Limited,Robotics,"Fire fighting robot, ordered by the Navy, Air Force and Army",iDEX orders,yes,https://idex.gov.in
 Radome Technologies And Services Private Limited,AI,"Aircraft health monitoring, ordered by the Indian Navy",iDEX orders,yes,https://idex.gov.in
+Meerkats HeatCrafters,Semiconductors,Thin coatings that move heat away from chips,"IISc, FSID",,https://www.fsid-iisc.in/our-startups/
+Meukron Technologies,Semiconductors,Very fine machining of glass and other hard materials for chips,"IISc, FSID",,https://www.fsid-iisc.in/our-startups/
+Molecular Semiconductors,Semiconductors,Organic materials for flexible and printed electronics,"IISc, FSID",,https://www.fsid-iisc.in/our-startups/
+Nabhdrishti Aerospace,Aerospace,Small gas turbines for drones and hybrid electric aircraft,"IISc, FSID",,https://www.fsid-iisc.in/our-startups/
+Pantherun Technologies,Cyber security,Patented encryption that protects data without slowing it down,"IISc, FSID",,https://www.fsid-iisc.in/our-startups/
+PolyMage Labs,AI,Compilers that make AI programs run faster,"IISc, FSID",,https://www.fsid-iisc.in/our-startups/
+Qualivon Technologies,Sensors,Light based sensors that measure several industrial gases at once,"IISc, FSID",,https://www.fsid-iisc.in/our-startups/
+Quan2D Technologies,Nanotechnology,Makes graphene like nano materials,"IISc, FSID",,https://www.fsid-iisc.in/our-startups/
+Ragavera Indic Technologies,AI,Speech recognition and text to speech for Indian languages,"IISc, FSID",,https://www.fsid-iisc.in/our-startups/
+Samvedan Technology,Sensors,Industrial and biomedical sensors,"IISc, FSID",,https://www.fsid-iisc.in/our-startups/
+Scidentai Solutions,AI,AI models built on science for improving industrial processes,"IISc, FSID",,https://www.fsid-iisc.in/our-startups/
+SimYog,Electronic design automation,Software that predicts electrical interference in car electronics before a prototype is made,"IISc, FSID",,https://www.fsid-iisc.in/our-startups/
+SpaceFields,Space tech,Rocket propulsion for commercial spaceflight and national security,"IISc, FSID",,https://www.fsid-iisc.in/our-startups/
+SuperQ Technologies India,Quantum,Superconductor based products,"IISc, FSID",,https://www.fsid-iisc.in/our-startups/
+SyncSense Technologies,AI,Dubbing and subtitles in many languages using generative AI,"IISc, FSID",,https://www.fsid-iisc.in/our-startups/
+Thinking Balloon,Defence,Tethered balloons that watch an area from the air,"IISc, FSID",,https://www.fsid-iisc.in/our-startups/
+Tsalla Aerospace,Aerospace,Fixed wing and multi rotor drones for military and industry,"IISc, FSID",,https://www.fsid-iisc.in/our-startups/
+Zenteiq Aitech Innovations,AI,AI models for engineering research and defence,"IISc, FSID",,https://www.fsid-iisc.in/our-startups/
