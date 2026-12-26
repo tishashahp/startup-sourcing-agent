@@ -1,0 +1,8 @@
+__pycache__/
+*.db
+reports/*
+!reports/.keep
+inbox/*
+!inbox/.keep
+last-run.log
+.DS_Store
